@@ -12,7 +12,7 @@ Site estático **Jekyll** publicado no GitHub Pages (domínio agenciagift.github
 - `_config.yml` — título, URL e plugins (mudar exige reiniciar o `serve`).
 - `_layouts/`, `_includes/`, `_sass/` — tema; `index.html` e demais páginas na raiz.
 - Páginas `email_enviado`, `email_com_erro` e `email_incompleto` (quando existem) fazem parte do fluxo do formulário de contato: confirme o fluxo antes de mexer.
-- Comunidade de desenvolvedores; foco atual em renda emergencial (estratégia em `~/.claude/plans/detalhes/gift.md`; produção de conteúdo em `docs/plano-producao-conteudo.md`). Discord foi removido do site.
+- Comunidade de desenvolvedores; foco desde 18/12/2026: só texto semanal no site e conversa no grupo, sem venda, curso, vídeo nem mentoria (histórico em `~/.claude/plans/detalhes/agenciagift.md`; produção de conteúdo em `docs/plano-producao-conteudo.md`). Discord foi removido do site.
 
 ## Site (template Histeregue Podcast)
 Desde 2026-11-04 o site usa o template do Histeregue Podcast (`histeregue.github.io`): slider de conteúdos, categorias, RSS. Posts em `_posts/` (modelo e fluxo em `docs/plano-producao-conteudo.md`); prévia local: `bundle exec jekyll serve`. Ambiente do GitHub Pages, plugins permitidos e o que o site usa: `docs/github-pages-ambiente.md`. Identidade visual provisória: depende do rebranding (`~/.claude/plans/detalhes/marca.md`).
