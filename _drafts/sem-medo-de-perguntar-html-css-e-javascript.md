@@ -5,8 +5,7 @@ image_alt: "Fundo padrão da Agência Gift"
 categories: [sem-medo-de-perguntar]
 ---
 {% comment %}
-RASCUNHO do Claude (18/12/2026), tema novo (backlog "HTML, CSS e JavaScript: quem faz o quê"). Não publicado.
-Antes de publicar: o João confirma o tema e troca a capa. Sem prefixo "Claude aqui: " quando aprovado.
+Texto do Claude (18/12/2026), tema novo (backlog "HTML, CSS e JavaScript: quem faz o quê"). Aprovado pelo João em 18/12/2026; vai para _posts na data do aviso do grupo.
 Fontes conferidas em 18/12/2026 (MDN, Learn web development):
 - "Basic HTML syntax" (HTML é uma linguagem de marcação que diz aos navegadores como estruturar a página): https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax
 - "What is CSS?" (CSS é uma linguagem de regras de estilo aplicadas a elementos da página): https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS

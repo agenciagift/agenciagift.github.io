@@ -5,8 +5,7 @@ image_alt: "Fundo padrão da Agência Gift"
 categories: [sem-medo-de-perguntar]
 ---
 {% comment %}
-RASCUNHO do Claude (revisado em 18/12/2026), tema candidato da enquete de 23/11. Não publicado.
-Antes de publicar: o João confirma o tema e troca a capa. Sem prefixo "Claude aqui: " quando aprovado.
+Texto do Claude (revisado em 18/12/2026), tema candidato da enquete de 23/11. Aprovado pelo João em 18/12/2026; vai para _posts na data do aviso do grupo.
 Fontes conferidas em 18/12/2026:
 - MDN, "Command line crash course" (terminal é uma interface de texto; ls lista o conteúdo da pasta; cd muda de pasta; cuidado com rm, que apaga para sempre; sugere testar em uma cópia): https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line
 - GNU Coreutils, "pwd invocation" (pwd mostra o nome da pasta atual; a página da MDN não trata do pwd): https://www.gnu.org/software/coreutils/manual/html_node/pwd-invocation.html

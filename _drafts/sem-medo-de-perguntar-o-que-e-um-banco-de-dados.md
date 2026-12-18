@@ -5,8 +5,7 @@ image_alt: "Fundo padrão da Agência Gift"
 categories: [sem-medo-de-perguntar]
 ---
 {% comment %}
-RASCUNHO do Claude (revisado em 18/12/2026), tema candidato da enquete de 23/11. Não publicado.
-Antes de publicar: o João confirma o tema e troca a capa. Sem prefixo "Claude aqui: " quando aprovado.
+Texto do Claude (revisado em 18/12/2026), tema candidato da enquete de 23/11. Aprovado pelo João em 18/12/2026; vai para _posts na data do aviso do grupo.
 Fontes conferidas em 18/12/2026:
 - MDN, "Client-server overview" (sites dinâmicos guardam dados em um banco de dados; o servidor busca ali os dados e monta a página): https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview
 - SQLite, "About SQLite" (SQLite é um mecanismo de banco de dados SQL, sem processo de servidor separado): https://www.sqlite.org/about.html
