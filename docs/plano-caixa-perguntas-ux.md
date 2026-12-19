@@ -2,7 +2,7 @@
 
 > **Status: concluído e publicado em 06/11/2026** (tarefas `gift-caixa-ux-*` encerradas). A seção "Estado final" abaixo vale sobre o texto original do plano; o resto fica como histórico das decisões.
 
-Tarefas no kanban: `gift-caixa-ux-decisoes`, `gift-caixa-ux-construir`, `gift-caixa-ux-testar` (`~/.claude/plans/tarefas.json`). Não é publicado no site (`docs/` está em `exclude`).
+Não é publicado no site (`docs/` está em `exclude`).
 
 ## Estado final (06/11/2026)
 - **Onde aparece:** fim de cada post e página **Conteúdos** (versão **compacta**, `compacta=true`); página **`/enviar-pergunta/`** (versão completa, fora da navegação). A página **Entrar** mantém um botão que leva a `/enviar-pergunta/`. O include antigo `caixa-perguntas.html` (botão) foi removido.

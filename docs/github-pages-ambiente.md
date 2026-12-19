@@ -73,7 +73,7 @@ Temas embutidos do GHP (via `theme:`/`remote_theme`): Primer (padrão do gem), A
 - **Compartilhar e relacionados** no fim de cada post (layout `post.html`), filtro por categoria e RSS na página Conteúdos.
 
 ## 6. Ideias que a whitelist permite (não aplicadas)
-- **`jekyll-redirect-from`**: se algum endereço de post mudar ou o domínio trocar (ex.: `agenciagift.com.br`), manter os links antigos funcionando.
+- **`jekyll-redirect-from`**: se algum endereço de post mudar, manter os links antigos funcionando. (O domínio `agenciagift.com.br` foi cancelado em 18/12/2026: o site fica em `agenciagift.github.io`.)
 - **`jekyll-include-cache`**: só se o build passar a demorar.
 - **`feed: categories:`** para um feed por categoria, se a comunidade quiser assinar só "carreira", por exemplo.
 - **`jekyll-github-metadata`** (`site.github`) para mostrar contribuidores/estrelas do repositório da comunidade.

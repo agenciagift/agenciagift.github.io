@@ -1,3 +1,5 @@
-[![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/agenciagift/agenciagift.github.io)
+# Agência Gift (site)
 
-Comunidade de desenvolvedores
+Comunidade de desenvolvedores: texto semanal "Sem medo de perguntar" e conversa no grupo do WhatsApp. Site Jekyll em https://agenciagift.github.io.
+
+Instruções de trabalho (build, regras, estrutura): `CLAUDE.md`. Produção de texto: `docs/plano-producao-conteudo.md`.

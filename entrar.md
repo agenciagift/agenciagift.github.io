@@ -22,8 +22,6 @@ Mande sua dúvida (sobre estudo, carreira, código, inglês ou IA) pela caixa de
 - **Quarta:** "Sem medo de perguntar", uma pergunta respondida no grupo e no site.
 - **Sexta:** oportunidades da semana.
 
-Outros encontros (mentoria aberta, lives) são avisados no grupo quando tiverem data.
-
 ## Sugestões de como se apresentar
 - nome, profissão, onde mora ou trabalha
 - como soube da comunidade
