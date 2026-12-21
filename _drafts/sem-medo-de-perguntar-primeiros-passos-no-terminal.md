@@ -9,7 +9,7 @@ Texto do Claude (revisado em 18/12/2026), tema candidato da enquete de 23/11. Ap
 Fontes conferidas em 18/12/2026:
 - MDN, "Command line crash course" (terminal é uma interface de texto; ls lista o conteúdo da pasta; cd muda de pasta; cuidado com rm, que apaga para sempre; sugere testar em uma cópia): https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line
 - GNU Coreutils, "pwd invocation" (pwd mostra o nome da pasta atual; a página da MDN não trata do pwd): https://www.gnu.org/software/coreutils/manual/html_node/pwd-invocation.html
-Observação: no Windows o terminal padrão (PowerShell) tem outros nomes de comando; este texto vale para macOS e Linux. Conferir se o João quer uma nota sobre Windows.
+Observação: nota sobre Windows aprovada pelo João em 21/12 (painel, tarefa gift-duvidas-joao): no PowerShell, `pwd`, `ls` e `cd` funcionam como apelidos; o resto dos comandos muda de nome.
 {% endcomment %}
 Você já viu alguém programando com uma tela preta cheia de texto e pensou: "por que não clica nos botões, como todo mundo?" A pergunta é justa, e a resposta ajuda a perder o medo dessa tela.
 
@@ -25,6 +25,8 @@ Imagine uma pasta de teste chamada `estudos`. Três comandos de **leitura** (só
 - `pwd`: mostra o nome da pasta em que você está agora;
 - `ls`: lista o que existe dentro dela;
 - `cd estudos`: entra na pasta `estudos`.
+
+**E no Windows?** O terminal padrão (PowerShell) aceita esses mesmos três comandos, `pwd`, `ls` e `cd`, então você consegue acompanhar este texto também por lá; só o formato do que aparece na tela é um pouco diferente. Outros comandos mudam de nome no Windows, por isso aqui ficamos nos três.
 
 ## Um cuidado
 A própria MDN avisa: comandos simples quase não têm risco, mas outros, como o `rm`, apagam para sempre, sem lixeira. Por isso, comece só pelos comandos que leem e treine em uma pasta de teste, nunca na pasta dos seus documentos.
