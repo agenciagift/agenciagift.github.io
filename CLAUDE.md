@@ -11,11 +11,10 @@ Site estático **Jekyll** publicado no GitHub Pages (domínio agenciagift.github
 ## Estrutura
 - `_config.yml` — título, URL e plugins (mudar exige reiniciar o `serve`).
 - `_layouts/`, `_includes/`, `_sass/` — tema; `index.html` e demais páginas na raiz.
-- Páginas `email_enviado`, `email_com_erro` e `email_incompleto` (quando existem) fazem parte do fluxo do formulário de contato: confirme o fluxo antes de mexer.
 - Comunidade de desenvolvedores; foco desde 18/12/2026: só texto semanal no site e conversa no grupo, sem venda, curso, vídeo nem mentoria (histórico em `~/.claude/plans/detalhes/agenciagift.md`; produção em `docs/plano-producao-conteudo.md`; calendário e mensagens do grupo em `agenciagift/comunidade`). Discord foi removido do site.
 
-## Site (template Histeregue Podcast)
-Desde 2026-11-04 o site usa o template do Histeregue Podcast (`histeregue.github.io`): slider de conteúdos, categorias, RSS. Posts em `_posts/` (modelo e fluxo em `docs/plano-producao-conteudo.md`); prévia local: `bundle exec jekyll serve`. Ambiente do GitHub Pages, plugins permitidos e o que o site usa: `docs/github-pages-ambiente.md`.  Rebranding encerrado em 18/12/2026: a identidade visual atual fica como está.
+## Site
+Template do Histeregue Podcast (`histeregue.github.io`): slider, categorias, RSS. Posts em `_posts/` (modelo e fluxo em `docs/plano-producao-conteudo.md`). Ambiente do GitHub Pages, plugins permitidos e o que o site usa: `docs/github-pages-ambiente.md`. Rebranding encerrado em 18/12/2026: a identidade visual atual fica como está.
 
 ## Regras
 1. **Commit e push direto na branch padrão, sem pedir OK** (autorizado pelo João; vale a regra global em `~/.claude/CLAUDE.md`). Se o build do Pages falhar ou houver regressão, corrija ou reverta na hora.

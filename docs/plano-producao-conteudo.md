@@ -41,7 +41,7 @@ Se faltar tempo, corta-se o verbete, nunca a caixa de perguntas: é o que alimen
 3. **Rascunho:** post em `_drafts/` com o front matter abaixo; checagem de fatos e de jargão.
 4. **Revisão:** uma pessoa que não escreveu lê como iniciante ("entendi sem pesquisar?").
 5. **Publicação:** mover para `_posts/` com a data; conferir o build; avisar no grupo.
-6. **Medir (mensal):** perguntas recebidas, posts publicados, visualizações, participação de iniciantes.
+6. **Medir (mensal):** ver "Medidas".
 
 Modelo de post:
 ```yaml
@@ -57,7 +57,7 @@ Capas ficam em `media/` e passam por `sh scripts/otimizar-imagens.sh`. Ambiente 
 Estrutura do texto: a pergunta como o iniciante faria; resposta em 1 parágrafo; analogia; exemplo mínimo; "onde ir depois" (1 link confiável); convite para mandar a próxima pergunta.
 
 ## Calendário
-O calendário semanal e os temas ficam em `agenciagift/comunidade` (`calendario/`), com rascunhos em `_drafts/` aqui. O "primeiro mês" de novembro/2026 (API, Git, front-end/back-end, mensagem de erro) já foi cumprido e encerrado.
+O calendário semanal e os temas ficam em `agenciagift/comunidade` (`calendario/`), com rascunhos em `_drafts/` aqui.
 
 ## Papéis (rodízio de voluntários)
 Editor da semana (escolhe o tema), redator, revisor-iniciante e quem responde a caixa. Meta: 2 a 3 pessoas por papel para não depender de uma só (hoje poucos escrevem quase tudo). Quando houver voluntários, listar aqui o papel, sem dados pessoais.
