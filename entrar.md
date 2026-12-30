@@ -20,7 +20,6 @@ Mande sua dúvida (sobre estudo, carreira, código, inglês ou IA) pela caixa de
 
 - **Segunda:** enquete rápida.
 - **Quarta:** "Sem medo de perguntar", uma pergunta respondida no grupo e no site.
-- **Sexta:** oportunidades da semana.
 
 ## Sugestões de como se apresentar
 - nome, profissão, onde mora ou trabalha
