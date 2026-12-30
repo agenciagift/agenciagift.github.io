@@ -3,6 +3,7 @@
 Site estático **Jekyll** publicado no GitHub Pages (domínio agenciagift.github.io).
 
 ## Comandos
+- Preview local exige Ruby 3.2 ou mais novo (o `Gemfile.lock` pede; com 3.1 o `bundle install` falha). No Mac, há um instalado pelo Homebrew.
 - `bundle install` — instala as gems (Gemfile usa `github-pages`, mesma versão do GitHub Pages)
 - `bundle exec jekyll serve` — preview local (http://127.0.0.1:4000)
 - `bundle exec jekyll build` — deve terminar sem erro antes de qualquer commit
